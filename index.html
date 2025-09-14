@@ -3,206 +3,161 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Chính sách Quyền riêng tư – <APP_NAME></title>
-  <meta name="description" content="Chính sách quyền riêng tư và xử lý dữ liệu người dùng cho ứng dụng <APP_NAME>." />
+  <title>Chính sách Quyền riêng tư – Đàm Duy Tiến</title>
+  <meta name="description" content="Chính sách quyền riêng tư và xử lý dữ liệu người dùng của ứng dụng Đàm Duy Tiến." />
   <style>
-    :root { --fg:#0f172a; --muted:#475569; --bg:#ffffff; --card:#f8fafc; --accent:#2563eb; }
-    html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.65}
-    .container{max-width:920px;margin:0 auto;padding:40px 20px}
-    header{margin-bottom:28px}
-    h1{font-size:34px;margin:0 0 6px}
-    h2{font-size:22px;margin:30px 0 10px}
-    h3{font-size:18px;margin:22px 0 8px}
-    p,li{font-size:16px;color:var(--fg)}
-    .muted{color:var(--muted)}
-    .card{background:var(--card);border-radius:14px;padding:18px 16px}
-    nav ol{display:flex;flex-wrap:wrap;gap:10px;padding-left:18px}
-    nav a{color:var(--accent);text-decoration:none}
-    nav a:hover{text-decoration:underline}
-    code, kbd{background:#eef2ff;padding:.1rem .35rem;border-radius:6px}
-    .badge{display:inline-block;background:#e2e8f0;border-radius:999px;padding:4px 10px;font-size:12px;margin-left:6px}
-    .grid{display:grid;gap:14px}
-    @media (min-width:720px){.grid{grid-template-columns:1fr 1fr}}
-    footer{margin-top:40px;font-size:14px;color:var(--muted)}
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+      color: #333;
+    }
+    h1, h2, h3 {
+      color: #222;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+    }
+    .muted {
+      color: #666;
+    }
+    ul {
+      margin-left: 20px;
+    }
   </style>
 </head>
 <body>
   <div class="container">
-    <header>
-      <h1>Chính sách Quyền riêng tư</h1>
-      <p class="muted">Áp dụng cho: <strong><APP_NAME></strong> <span class="badge">phiên bản <APP_VERSION></span></p>
-      <p class="muted">Ngày hiệu lực/cập nhật gần nhất: <strong><LAST_UPDATED></strong></p>
-      <div class="card">
-        <p>Tài liệu này giải thích cách chúng tôi thu thập, sử dụng, lưu trữ, chia sẻ và bảo vệ dữ liệu cá nhân của bạn khi sử dụng <strong><APP_NAME></strong>. Chính sách này được soạn để đáp ứng yêu cầu của Google (Google Cloud Console / Google Play Console / OAuth Verification) về minh bạch dữ liệu người dùng.</p>
-      </div>
-    </header>
+    <h1>Chính sách Quyền riêng tư</h1>
+    <p class="muted">Áp dụng cho: <strong>Đàm Duy Tiến</strong></p>
+    <p class="muted">Ngày hiệu lực/cập nhật gần nhất: <strong>14/09/2025</strong></p>
 
-    <nav aria-label="Mục lục">
-      <h2>Mục lục</h2>
-      <ol>
-        <li><a href="#summary">Tóm tắt ngắn</a></li>
-        <li><a href="#data-we-collect">Dữ liệu chúng tôi thu thập</a></li>
-        <li><a href="#purpose">Mục đích xử lý</a></li>
-        <li><a href="#sharing">Chia sẻ & công bố</a></li>
-        <li><a href="#retention">Lưu trữ & thời hạn</a></li>
-        <li><a href="#security">Bảo mật</a></li>
-        <li><a href="#rights">Quyền của bạn</a></li>
-        <li><a href="#deletion">Xóa dữ liệu & hủy tài khoản</a></li>
-        <li><a href="#children">Trẻ em</a></li>
-        <li><a href="#cookies">Cookie & công nghệ tương tự</a></li>
-        <li><a href="#third-parties">Dịch vụ của bên thứ ba</a></li>
-        <li><a href="#intl">Chuyển dữ liệu quốc tế</a></li>
-        <li><a href="#changes">Thay đổi chính sách</a></li>
-        <li><a href="#contact">Liên hệ</a></li>
-        <li><a href="#google-policy">Cam kết với Chính sách Dữ liệu người dùng của Google</a></li>
-      </ol>
-    </nav>
+    <p>Tài liệu này giải thích cách chúng tôi thu thập, sử dụng, lưu trữ, chia sẻ và bảo vệ dữ liệu cá nhân của bạn khi sử dụng dịch vụ của <strong>Đàm Duy Tiến</strong>. Chính sách này được soạn để đáp ứng yêu cầu của Google (Google Cloud Console / Google Play Console / OAuth Verification) về minh bạch dữ liệu người dùng.</p>
 
-    <section id="summary">
-      <h2>1) Tóm tắt ngắn</h2>
-      <ul>
-        <li>Chỉ thu thập dữ liệu cần thiết để vận hành và cải thiện <APP_NAME>.</li>
-        <li>Không bán dữ liệu cá nhân của bạn.</li>
-        <li>Mã hóa dữ liệu khi truyền tải (HTTPS/TLS); hạn chế truy cập nội bộ.</li>
-        <li>Bạn có thể yêu cầu truy cập, chỉnh sửa, tải xuống hoặc xóa dữ liệu bất cứ lúc nào qua <a href="mailto:<CONTACT_EMAIL>"><CONTACT_EMAIL></a>.</li>
-      </ul>
-    </section>
+    <h2>Mục lục</h2>
+    <ol>
+      <li><a href="#summary">Tóm tắt ngắn</a></li>
+      <li><a href="#data-we-collect">Dữ liệu chúng tôi thu thập</a></li>
+      <li><a href="#purpose">Mục đích xử lý</a></li>
+      <li><a href="#sharing">Chia sẻ & công bố</a></li>
+      <li><a href="#retention">Lưu trữ & thời hạn</a></li>
+      <li><a href="#security">Bảo mật</a></li>
+      <li><a href="#rights">Quyền của bạn</a></li>
+      <li><a href="#deletion">Xóa dữ liệu & hủy tài khoản</a></li>
+      <li><a href="#children">Trẻ em</a></li>
+      <li><a href="#cookies">Cookie & công nghệ tương tự</a></li>
+      <li><a href="#third-parties">Dịch vụ của bên thứ ba</a></li>
+      <li><a href="#intl">Chuyển dữ liệu quốc tế</a></li>
+      <li><a href="#changes">Thay đổi chính sách</a></li>
+      <li><a href="#contact">Liên hệ</a></li>
+      <li><a href="#google-policy">Cam kết với Chính sách Dữ liệu người dùng của Google</a></li>
+    </ol>
 
-    <section id="data-we-collect">
-      <h2>2) Dữ liệu chúng tôi thu thập</h2>
-      <div class="grid">
-        <div class="card">
-          <h3>A. Thông tin do bạn cung cấp</h3>
-          <ul>
-            <li>Thông tin tài khoản: tên, email (Google), ảnh hồ sơ (nếu bạn cho phép).</li>
-            <li>Nội dung bạn nhập/tải lên trong ứng dụng (ví dụ: hồ sơ, cài đặt).</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>B. Dữ liệu tự động thu thập</h3>
-          <ul>
-            <li>Dữ liệu thiết bị & nhật ký: địa chỉ IP rút gọn, loại trình duyệt, hệ điều hành, tem thời gian.</li>
-            <li>Sự kiện sử dụng: trang đã xem, tính năng được dùng, lỗi ứng dụng.</li>
-          </ul>
-        </div>
-        <div class="card" style="grid-column:1/-1">
-          <h3>C. Dữ liệu từ Google API (nếu bạn cấp quyền OAuth)</h3>
-          <p class="muted">Chỉ áp dụng nếu ứng dụng yêu cầu các phạm vi (scopes) cụ thể. Hãy thay thế danh sách bên dưới cho đúng với sản phẩm của bạn.</p>
-          <ul>
-            <li><code>openid</code>, <code>email</code>, <code>profile</code> – dùng để đăng nhập và hiển thị thông tin cơ bản.</li>
-            <li>(Tùy chọn) <code>https://www.googleapis.com/auth/drive.file</code> – tạo/đọc tệp do ứng dụng tạo trong Google Drive của bạn.</li>
-            <li>(Tùy chọn) Các scope nhạy cảm/giới hạn (ví dụ Gmail, Calendar…) – <strong>chỉ</strong> dùng cho tính năng cốt lõi và tuân thủ Chính sách “Limited Use”.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
+    <h2 id="summary">1) Tóm tắt ngắn</h2>
+    <ul>
+      <li>Chỉ thu thập dữ liệu cần thiết để vận hành và cải thiện dịch vụ.</li>
+      <li>Không bán dữ liệu cá nhân của bạn.</li>
+      <li>Mã hóa dữ liệu khi truyền tải (HTTPS/TLS); hạn chế truy cập nội bộ.</li>
+      <li>Bạn có thể yêu cầu truy cập, chỉnh sửa, tải xuống hoặc xóa dữ liệu bất cứ lúc nào qua email: <a href="mailto:tiendd.devgg@gmail.com">tiendd.devgg@gmail.com</a>.</li>
+    </ul>
 
-    <section id="purpose">
-      <h2>3) Mục đích xử lý</h2>
-      <ul>
-        <li>Cung cấp tính năng cốt lõi của <APP_NAME> và dịch vụ hỗ trợ.</li>
-        <li>Cải thiện chất lượng sản phẩm, chẩn đoán lỗi, phân tích hiệu năng.</li>
-        <li>Tuân thủ pháp luật, phòng chống gian lận và lạm dụng.</li>
-        <li>Gửi thông báo dịch vụ quan trọng (ví dụ thay đổi điều khoản, vấn đề bảo mật).</li>
-      </ul>
-    </section>
+    <h2 id="data-we-collect">2) Dữ liệu chúng tôi thu thập</h2>
+    <h3>A. Thông tin do bạn cung cấp</h3>
+    <ul>
+      <li>Thông tin tài khoản: tên, email (nếu bạn đăng ký qua Google), ảnh hồ sơ (nếu có).</li>
+      <li>Nội dung bạn nhập/tải lên trong ứng dụng (ví dụ: hồ sơ người dùng, cài đặt, nội dung bạn thực hiện).</li>
+    </ul>
+    <h3>B. Dữ liệu tự động thu thập</h3>
+    <ul>
+      <li>Dữ liệu thiết bị & nhật ký: địa chỉ IP rút gọn, loại trình duyệt, hệ điều hành, thời gian truy cập.</li>
+      <li>Sự kiện sử dụng: trang bạn xem, tính năng bạn dùng, lỗi (nếu có).</li>
+    </ul>
+    <h3>C. Dữ liệu từ Google API (nếu bạn sử dụng OAuth)</h3>
+    <ul>
+      <li><code>openid</code>, <code>email</code>, <code>profile</code>: để đăng nhập và hiển thị thông tin cơ bản.</li>
+      <!-- Thêm scope khác tại đây nếu bạn có dùng -->
+    </ul>
 
-    <section id="sharing">
-      <h2>4) Chia sẻ & công bố</h2>
-      <ul>
-        <li>Không bán hay cho thuê dữ liệu cá nhân.</li>
-        <li>Chia sẻ với nhà cung cấp dịch vụ xử lý thay mặt chúng tôi (ví dụ: lưu trữ đám mây, phân tích), theo hợp đồng bảo mật.</li>
-        <li>Chia sẻ khi có yêu cầu pháp lý hợp lệ hoặc để bảo vệ quyền lợi hợp pháp của chúng tôi và người dùng.</li>
-      </ul>
-    </section>
+    <h2 id="purpose">3) Mục đích xử lý</h2>
+    <ul>
+      <li>Cung cấp chức năng chính và hỗ trợ người dùng.</li>
+      <li>Cải thiện chất lượng sản phẩm, chẩn đoán lỗi, phân tích hiệu suất.</li>
+      <li>Tuân thủ quy định pháp luật, phòng tránh gian lận và lạm dụng.</li>
+      <li>Gửi thông báo quan trọng (ví dụ: cập nhật chính sách, bảo mật).</li>
+    </ul>
 
-    <section id="retention">
-      <h2>5) Lưu trữ & thời hạn</h2>
-      <p>Chúng tôi lưu trữ dữ liệu trong thời gian cần thiết cho các mục đích nêu trên hoặc theo yêu cầu pháp luật. Khi không còn cần thiết, dữ liệu sẽ được xóa hoặc ẩn danh hóa an toàn.</p>
-    </section>
+    <h2 id="sharing">4) Chia sẻ & công bố</h2>
+    <ul>
+      <li>Không bán hoặc cho thuê dữ liệu cá nhân.</li>
+      <li>Chia sẻ với bên thứ ba thực hiện dịch vụ thay mặt (ví dụ: lưu trữ, phân tích), có hợp đồng bảo mật.</li>
+      <li>Chia sẻ khi được yêu cầu bởi pháp luật hoặc nếu cần để bảo vệ quyền lợi hợp pháp.</li>
+    </ul>
 
-    <section id="security">
-      <h2>6) Bảo mật</h2>
-      <ul>
-        <li>Mã hóa khi truyền tải (TLS/HTTPS); (tùy chọn) mã hóa khi lưu trữ.</li>
-        <li>Kiểm soát truy cập dựa trên vai trò; ghi nhật ký truy cập.</li>
-        <li>Sao lưu định kỳ và quy trình ứng phó sự cố.</li>
-      </ul>
-    </section>
+    <h2 id="retention">5) Lưu trữ & thời hạn</h2>
+    <p>Dữ liệu được lưu trong thời gian cần thiết cho các mục đích ở trên hoặc theo luật. Khi không còn cần thiết, dữ liệu sẽ được xóa hoặc ẩn danh.</p>
 
-    <section id="rights">
-      <h2>7) Quyền của bạn</h2>
-      <p>Tùy theo luật hiện hành (ví dụ GDPR/CCPA nếu áp dụng), bạn có thể yêu cầu: truy cập, đính chính, di chuyển, hạn chế xử lý, phản đối hoặc xóa dữ liệu cá nhân. Gửi yêu cầu qua <a href="mailto:<CONTACT_EMAIL>"><CONTACT_EMAIL></a>. Chúng tôi có thể yêu cầu xác minh danh tính trước khi xử lý yêu cầu.</p>
-    </section>
+    <h2 id="security">6) Bảo mật</h2>
+    <ul>
+      <li>Mã hóa dữ liệu khi truyền tải (HTTPS).</li>
+      <li>Kiểm soát truy cập nội bộ & phân quyền.</li>
+      <li>Sao lưu dữ liệu định kỳ; quy trình xử lý sự cố.</li>
+    </ul>
 
-    <section id="deletion">
-      <h2>8) Xóa dữ liệu & hủy tài khoản</h2>
-      <ol>
-        <li><strong>Trong ứng dụng:</strong> Vào <em>Cài đặt &gt; Tài khoản</em> &gt; <em>Xóa tài khoản</em> để xóa tài khoản và dữ liệu liên quan.</li>
-        <li><strong>Qua email:</strong> Gửi yêu cầu tới <a href="mailto:<CONTACT_EMAIL>"><CONTACT_EMAIL></a> với tiêu đề “Yêu cầu xóa dữ liệu <APP_NAME>”.</li>
-        <li><strong>Google Drive (nếu có):</strong> Bạn có thể tự xóa các tệp do <APP_NAME> tạo trong thư mục <em>Ứng dụng</em> của Google Drive.</li>
-      </ol>
-      <p>Thời gian xử lý tối đa: <PROCESSING_TIMEFRAME> (ví dụ 30 ngày). Một số dữ liệu sao lưu có thể tồn tại thêm tối đa <BACKUP_RETENTION> (ví dụ 90 ngày) trước khi bị ghi đè.</p>
-    </section>
+    <h2 id="rights">7) Quyền của bạn</h2>
+    <p>Bạn có quyền theo luật hiện hành: xem, chỉnh sửa, hạn chế xử lý hoặc xóa dữ liệu. Gửi yêu cầu qua email: <a href="mailto:tiendd.devgg@gmail.com">tiendd.devgg@gmail.com</a>.</p>
 
-    <section id="children">
-      <h2>9) Trẻ em</h2>
-      <p><APP_NAME> không dành cho trẻ em dưới <MIN_AGE> tuổi. Chúng tôi không cố ý thu thập dữ liệu từ trẻ em. Nếu bạn tin rằng trẻ em đã cung cấp dữ liệu, hãy liên hệ để chúng tôi kịp thời xóa.</p>
-    </section>
+    <h2 id="deletion">8) Xóa dữ liệu & hủy tài khoản</h2>
+    <ol>
+      <li>Trong ứng dụng: vào phần cài đặt → tài khoản → xóa tài khoản.</li>
+      <li>Qua email: gửi yêu cầu tới <a href="mailto:tiendd.devgg@gmail.com">tiendd.devgg@gmail.com</a>.</li>
+    </ol>
+    <p>Thời gian xử lý: tối đa 30 ngày kể từ khi nhận được yêu cầu.</p>
 
-    <section id="cookies">
-      <h2>10) Cookie & công nghệ tương tự</h2>
-      <p>Chúng tôi có thể sử dụng cookie bắt buộc cho chức năng đăng nhập và bảo mật. (Tùy chọn) Cookie phân tích hiệu năng chỉ được đặt khi bạn đồng ý.</p>
-    </section>
+    <h2 id="children">9) Trẻ em</h2>
+    <p>Dịch vụ không dành cho trẻ em dưới <strong>13 tuổi</strong>. Nếu bạn tin rằng trẻ em đã cung cấp dữ liệu, hãy liên hệ để được xóa.</p>
 
-    <section id="third-parties">
-      <h2>11) Dịch vụ của bên thứ ba</h2>
-      <p>Chúng tôi có thể tích hợp các dịch vụ sau (hãy sửa cho phù hợp):</p>
-      <ul>
-        <li>Google Sign-In / Identity Services (đăng nhập an toàn).</li>
-        <li>Google Drive API (làm việc với tệp do ứng dụng tạo).</li>
-        <li>(Tùy chọn) Google Analytics/Cloud Logging (phân tích & chẩn đoán).</li>
-      </ul>
-      <p>Việc sử dụng các dịch vụ này tuân theo điều khoản và chính sách của nhà cung cấp tương ứng.</p>
-    </section>
+    <h2 id="cookies">10) Cookie & công nghệ tương tự</h2>
+    <p>Sử dụng cookie cần thiết cho bảo mật và chức năng cơ bản. Cookie phân tích chỉ khi bạn đồng ý.</p>
 
-    <section id="intl">
-      <h2>12) Chuyển dữ liệu quốc tế</h2>
-      <p>Dữ liệu có thể được xử lý tại các quốc gia nơi chúng tôi hoặc nhà cung cấp dịch vụ đặt máy chủ. Chúng tôi áp dụng biện pháp bảo vệ thích hợp theo luật hiện hành.</p>
-    </section>
+    <h2 id="third-parties">11) Dịch vụ bên thứ ba</h2>
+    <ul>
+      <li>Google Sign-In / Identity Services</li>
+      <li>(Nếu có) API của Google như Drive, Gmail,…</li>
+      <li>(Nếu có) Google Analytics hoặc công cụ phân tích khác.</li>
+    </ul>
 
-    <section id="changes">
-      <h2>13) Thay đổi chính sách</h2>
-      <p>Chúng tôi có thể cập nhật chính sách này để phản ánh thay đổi về pháp lý hoặc tính năng. Khi cập nhật đáng kể, chúng tôi sẽ thông báo trong ứng dụng hoặc qua email. Ngày hiệu lực được nêu ở đầu tài liệu.</p>
-    </section>
+    <h2 id="intl">12) Chuyển dữ liệu quốc tế</h2>
+    <p>Dữ liệu có thể được xử lý tại quốc gia khác nơi máy chủ hoặc dịch vụ đặt. Chúng tôi đảm bảo áp dụng biện pháp bảo mật phù hợp.</p>
 
-    <section id="contact">
-      <h2>14) Liên hệ</h2>
-      <address>
-        Tên pháp lý: <LEGAL_NAME><br/>
-        Địa chỉ: <LEGAL_ADDRESS><br/>
-        Email: <a href="mailto:<CONTACT_EMAIL>"><CONTACT_EMAIL></a><br/>
-        (Tùy chọn) SĐT: <CONTACT_PHONE>
-      </address>
-    </section>
+    <h2 id="changes">13) Thay đổi chính sách</h2>
+    <p>Có thể cập nhật chính sách khi luật hoặc tính năng thay đổi. Ngày cập nhật mới sẽ được ghi ở đầu tài liệu. Nếu thay đổi lớn, sẽ thông báo trong ứng dụng hoặc qua email.</p>
 
-    <section id="google-policy" class="card">
-      <h2>15) Cam kết với Chính sách Dữ liệu người dùng của Google</h2>
-      <ul>
-        <li>Chỉ yêu cầu các phạm vi (scopes) tối thiểu cần thiết. Không chuyển dữ liệu Google cho quảng cáo nhắm mục tiêu hoặc bán dữ liệu.</li>
-        <li>Không sử dụng dữ liệu từ các API nhạy cảm (ví dụ Gmail/Calendar/Drive) cho mục đích ngoài tính năng cốt lõi.</li>
-        <li>Cho phép người dùng xem, xuất và xóa dữ liệu của họ; cung cấp đường dẫn xóa tài khoản rõ ràng.</li>
-        <li>Áp dụng <em>Limited Use</em> đối với dữ liệu người dùng Google: không cho con người đọc trừ khi được bạn đồng ý, vì lý do bảo mật, tuân thủ pháp luật, hoặc để cung cấp/duy trì tính năng.</li>
-      </ul>
-    </section>
+    <h2 id="contact">14) Liên hệ</h2>
+    <p>Tên pháp lý: Đàm Duy Tiến<br/>
+      Email: <a href="mailto:tiendd.devgg@gmail.com">tiendd.devgg@gmail.com</a><br/>
+      Số điện thoại: 0983408328<br/>
+      Địa chỉ: [Thêm địa chỉ nếu có]
+    </p>
+
+    <h2 id="google-policy">15) Cam kết với Chính sách Dữ liệu người dùng của Google</h2>
+    <ul>
+      <li>Chỉ xin quyền tối thiểu; không dùng dữ liệu cho quảng cáo hay bán dữ liệu.</li>
+      <li>Dữ liệu từ APIs nhạy cảm chỉ dùng cho chức năng cốt lõi, tuân thủ “Limited Use”.</li>
+      <li>Cung cấp quyền cho người dùng: xem, xuất, xoá dữ liệu; đường dẫn xóa rõ ràng.</li>
+      <li>Không cho người không được phép truy cập dữ liệu, trừ khi luật yêu cầu.</li>
+    </ul>
 
     <footer>
-      © <span id="year"></span> <LEGAL_NAME>. Mọi quyền được bảo lưu.
+      <p>© 2025 Đàm Duy Tiến. Mọi quyền được bảo lưu.</p>
     </footer>
   </div>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
 </body>
 </html>
